@@ -1,0 +1,6 @@
+.DS_Store
+node_modules/
+*.log
+dist/
+release-notes.md
+us-military-pay-open-data-*.zip

@@ -1,0 +1,77 @@
+{
+  "bas_2026": {
+    "enlisted": 476.95,
+    "officer": 328.48,
+    "bas_ii_enlisted": 953.90,
+    "status": "2026 Official DFAS Rate (eff. Jan 1, 2026)"
+  },
+  "bas_2027": {
+    "enlisted": 486.80,
+    "officer": 335.38,
+    "bas_ii_enlisted": 973.60,
+    "effective_date": "2027-01-01",
+    "increase_pct": 2.1,
+    "source": "https://militarypay.defense.gov/Pay/Allowances/BAS/",
+    "status": "2027 Official DoD Rate (eff. Jan 1, 2027; +2.1%; DFAS table pending mirror)"
+  },
+  "bah_2027": {
+    "avg_increase_pct": 2.3,
+    "announced_date": "2026-12-10",
+    "effective_date": "2027-01-01",
+    "dtmo_lookup_url": "https://www.travel.defense.gov/Allowances/Basic-Allowance-for-Housing/BAH-Rate-Lookup/"
+  },
+  "deployment": {
+    "hfp_monthly": 450.00,
+    "idp_monthly": 275.00,
+    "idp_daily": 9.16,
+    "fsa_monthly": 300.00,
+    "fsa_daily": 10.00,
+    "hdp_l_tiers": [50, 100, 150],
+    "sdp_apr": 0.10,
+    "sdp_max_deposit": 10000,
+    "czte_highest_enlisted_grade": "E-9",
+    "czte_highest_enlisted_role": "Sergeant Major of the Army / Senior Enlisted Advisor",
+    "czte_sma_base_2026": 11166.90,
+    "note": "HFP ($450/mo), IDP ($275/mo), and FSA ($300/mo) reflect Oct 2026 statutory DoD increases; members may only receive HFP or IDP for a given period, never both. Officer CZTE cap uses 26 U.S.C. § 112(c)(5) Sergeant Major of the Army basic pay ($11,166.90/mo in 2026) plus HFP/IDP."
+  },
+  "pcs_jtr": {
+    "malt_per_mile": 0.235,
+    "malt_effective": "2026-07-01",
+    "per_diem_conus_fy2027": 181.00,
+    "per_diem_dep_12_plus_pct": 0.75,
+    "per_diem_dep_under_12_pct": 0.50,
+    "miles_first_day": 400,
+    "miles_per_day_after": 350,
+    "weight_allowances": {
+      "E-1": [5000, 8000], "E-2": [5000, 8000], "E-3": [5000, 8000],
+      "E-4": [7000, 8000], "E-5": [7000, 9000], "E-6": [8000, 11000],
+      "E-7": [11000, 13000], "E-8": [12000, 14000], "E-9": [13000, 15000],
+      "W-1": [10000, 12000], "W-2": [12500, 13500], "W-3": [13000, 14500],
+      "W-4": [14000, 17000], "W-5": [16000, 17500],
+      "O-1": [10000, 12000], "O-1E": [10000, 12000],
+      "O-2": [12500, 13500], "O-2E": [12500, 13500],
+      "O-3": [13000, 14500], "O-3E": [13000, 14500],
+      "O-4": [14000, 17000], "O-5": [16000, 17500],
+      "O-6": [18000, 18000], "O-7": [18000, 18000], "O-8": [18000, 18000],
+      "O-9": [18000, 18000], "O-10": [18000, 18000]
+    }
+  },
+  "retirement": {
+    "brs_multiplier": 0.02,
+    "high3_multiplier": 0.025,
+    "tsp_auto_pct": 0.01,
+    "tsp_max_match_pct": 0.04,
+    "cola_2027_pct": 0.036
+  },
+  "tsp_2027": {
+    "irs_notice": "IRS Notice 2026-66 / IR-2026-136",
+    "elective_deferral_limit": 25500,
+    "catchup_50_plus": 8500,
+    "super_catchup_60_63": 11750,
+    "annual_additions_limit_415c": 75000,
+    "mandatory_roth_catchup_wage_threshold": 155000,
+    "brs_auto_pct": 0.01,
+    "brs_max_match_pct": 0.04,
+    "default_annual_return_pct": 7.0
+  }
+}

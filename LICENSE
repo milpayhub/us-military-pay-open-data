@@ -1,0 +1,21 @@
+Dual License Notice — US Military Pay & VA COLA Open Dataset
+=================================================================
+
+This repository separates public-domain dataset artifacts from software scripts
+under two distinct licenses:
+
+1. Data Files (`data/json/*`, `data/csv/*`):
+   Licensed under **CC0 1.0 Universal (Public Domain Dedication)**.
+   Underlying U.S. federal military pay tables, BAS/BAH schedules, statutory
+   pay date rules, and VA compensation rates are works of the U.S. Government
+   (17 U.S.C. § 105). See `LICENSE-DATA` for full terms.
+
+2. Validation, Build Scripts & Workflows (`scripts/*`, `.github/*`):
+   Licensed under the **MIT License**. See `LICENSE-CODE` for full terms.
+
+Non-Affiliation Disclaimer
+--------------------------
+This project is maintained independently by MilPayHub Maintainers and is NOT
+affiliated with, endorsed by, or sponsored by the U.S. Department of Defense
+(DoD), Defense Finance and Accounting Service (DFAS), Department of Veterans
+Affairs (VA), Internal Revenue Service (IRS), USAA, or Navy Federal Credit Union.

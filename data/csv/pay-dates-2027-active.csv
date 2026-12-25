@@ -1,0 +1,25 @@
+period,official,nfcu,usaa,note
+Jan Mid-Month,2027-01-15,2027-01-14,2027-01-13,First 2027 pay period (reflects 2027 pay rates once enacted)
+Jan End-of-Month,2027-02-01,2027-01-29,2027-01-28,Regular 1st of month payday (Monday)
+Feb Mid-Month,2027-02-12,2027-02-11,2027-02-10,Shifted early: Feb 15 is Presidents' Day (Federal Holiday)
+Feb End-of-Month,2027-03-01,2027-02-26,2027-02-25,Regular 1st of month payday (Monday)
+Mar Mid-Month,2027-03-15,2027-03-12,2027-03-11,Regular 15th payday (Monday)
+Mar End-of-Month,2027-04-01,2027-03-31,2027-03-30,Regular 1st of month payday (Thursday)
+Apr Mid-Month,2027-04-15,2027-04-14,2027-04-13,Regular 15th payday (Thursday)
+Apr End-of-Month,2027-04-30,2027-04-29,2027-04-28,Shifted early: May 1 falls on Saturday
+May Mid-Month,2027-05-14,2027-05-13,2027-05-12,Shifted early: May 15 falls on Saturday
+May End-of-Month,2027-06-01,2027-05-28,2027-05-27,Regular June 1 payday; early deposit skips May 31 Memorial Day
+Jun Mid-Month,2027-06-15,2027-06-14,2027-06-11,Regular 15th payday (Tuesday)
+Jun End-of-Month,2027-07-01,2027-06-30,2027-06-29,Regular 1st of month payday (Thursday)
+Jul Mid-Month,2027-07-15,2027-07-14,2027-07-13,Regular 15th payday (Thursday)
+Jul End-of-Month,2027-07-30,2027-07-29,2027-07-28,Shifted early: Aug 1 falls on Sunday
+Aug Mid-Month,2027-08-13,2027-08-12,2027-08-11,Shifted early: Aug 15 falls on Sunday
+Aug End-of-Month,2027-09-01,2027-08-31,2027-08-30,Regular 1st of month payday (Wednesday)
+Sep Mid-Month,2027-09-15,2027-09-14,2027-09-13,Regular 15th payday (Wednesday)
+Sep End-of-Month,2027-10-01,2027-09-30,2027-09-29,Regular 1st of month payday (Friday)
+Oct Mid-Month,2027-10-15,2027-10-14,2027-10-13,Regular 15th payday (Friday)
+Oct End-of-Month,2027-11-01,2027-10-29,2027-10-28,Regular 1st of month payday (Monday)
+Nov Mid-Month,2027-11-15,2027-11-12,2027-11-10,Regular Nov 15 payday; early deposit skips Nov 11 Veterans Day
+Nov End-of-Month,2027-12-01,2027-11-30,2027-11-29,Regular 1st of month payday (Wednesday)
+Dec Mid-Month,2027-12-15,2027-12-14,2027-12-13,Regular 15th payday (Wednesday)
+Dec End-of-Month,2027-12-30,2027-12-29,2027-12-28,"Shifted early: Jan 1, 2028 is Saturday; OPM New Year's Day observed Fri Dec 31, 2027"

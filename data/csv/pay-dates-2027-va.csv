@@ -1,0 +1,14 @@
+entitlement,official,note
+December 2026,2026-12-31,First payment with 2027 3.6% COLA (Jan 1 is New Year's Day)
+January 2027,2027-02-01,Regular 1st business day (Monday)
+February 2027,2027-03-01,Regular 1st business day (Monday)
+March 2027,2027-04-01,Regular 1st business day (Thursday)
+April 2027,2027-04-30,Shifted early: May 1 is Saturday (2nd deposit in April)
+May 2027,2027-06-01,Regular 1st business day (Tuesday); no deposit in May
+June 2027,2027-07-01,Regular 1st business day (Thursday)
+July 2027,2027-07-30,Shifted early: Aug 1 is Sunday (2nd deposit in July)
+August 2027,2027-09-01,Regular 1st business day (Wednesday); no deposit in August
+September 2027,2027-10-01,Regular 1st business day (Friday)
+October 2027,2027-11-01,Regular 1st business day (Monday)
+November 2027,2027-12-01,Regular 1st business day (Wednesday)
+December 2027,2027-12-30,"Shifted early: Jan 1, 2028 is Saturday; observed federal holiday Fri Dec 31, 2027"

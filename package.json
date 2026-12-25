@@ -1,0 +1,21 @@
+{
+  "name": "us-military-pay-open-data",
+  "version": "2027.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Machine-readable JSON and CSV datasets for U.S. military basic pay, 2027 pay dates, 2027 DoD BAS, 2027 DTMO BAH, and 2027 VA disability COLA rates.",
+  "homepage": "https://milpayhub.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/milpayhub/us-military-pay-open-data.git"
+  },
+  "license": "CC0-1.0 AND MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build-csv": "node scripts/build-csv.mjs",
+    "validate": "node scripts/validate.mjs",
+    "test": "node scripts/validate.mjs"
+  }
+}

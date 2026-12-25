@@ -1,0 +1,56 @@
+name: Release Dataset Bundle
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Validate datasets before publishing release
+        run: node scripts/validate.mjs
+
+      - name: Package clean dataset archive
+        run: |
+          ARCHIVE="us-military-pay-open-data-${GITHUB_REF_NAME}.zip"
+          zip -r "$ARCHIVE" data/ LICENSE LICENSE-DATA LICENSE-CODE SOURCES.md CHANGELOG.md README.md
+
+      - name: Extract release notes from CHANGELOG.md
+        run: |
+          node -e '
+            const fs = require("node:fs");
+            const tag = process.env.GITHUB_REF_NAME;
+            const md = fs.readFileSync("CHANGELOG.md", "utf8");
+            const esc = tag.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+            const re = new RegExp(`^## \\[${esc}\\][^\\n]*\\n([\\s\\S]*?)(?=\\n## \\[|$)`, "m");
+            const m = md.match(re);
+            const notes = m ? m[1].trim() : `Automated dataset release ${tag} verified from official .gov/.mil sources.`;
+            fs.writeFileSync("release-notes.md", notes + "\n");
+          '
+
+      - name: Create GitHub Release via github-actions[bot]
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          ARCHIVE="us-military-pay-open-data-${GITHUB_REF_NAME}.zip"
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            echo "Release $GITHUB_REF_NAME already exists."
+          else
+            gh release create "$GITHUB_REF_NAME" \
+              "$ARCHIVE" \
+              --title "$GITHUB_REF_NAME" \
+              --notes-file release-notes.md
+          fi
